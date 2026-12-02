@@ -1,6 +1,6 @@
 # persist-diff
 
-Snapshot the places Windows uses to auto-start programs, then diff two snapshots to see what changed.
+Snapshot the places Windows uses to auto-start programs, then diff two snapshots to see what has changed.
 
 Useful for checking what an installer, update, or sketchy download added to your system.
 
