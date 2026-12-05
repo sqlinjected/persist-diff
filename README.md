@@ -14,8 +14,8 @@ Useful for checking what an installer, update, or sketchy download added to your
 
 ## Requirements
 
-- Windows (for taking snapshots)
-- Python 3
+- Windows
+- Python
 
 ## Usage
 
